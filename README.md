@@ -60,6 +60,7 @@ This repository contains a comprehensive list of various SEO tools categorized i
 - [fatjoe](https://fatjoe.com)
 - [SERPninja](https://serpninja.io)
 - [UpperRanks](https://theupperranks.com)
+- [GEOboom](https://www.geoboom.io)
 
 ## 💻 Technical
 - [Google Search Console](https://search.google.com/search-console/)
